@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang='en'>
+<head>
+<meta charset='utf-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1, viewport-fit=cover'>
+<meta name='robots' content='noindex, nofollow, noimageindex'>
+<meta name='color-scheme' content='light'>
+<meta name='theme-color' content='#FFFFFF'>
+<title>Privacy · BOcean</title>
+<style>
+:root {
+  --navy: #001133;
+  --royal: #1A6BFF;
+  --gold: #F5B921;
+  --ink: #0B1C38;
+  --muted: #5A6D8C;
+  --paper: #FFFFFF;
+  --line: rgba(11,28,56,.1);
+  font-family: 'SF Pro Text', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  color: var(--ink);
+  background: #FFFFFF;
+  min-height: 100%;
+}
+.wrap {
+  max-width: 520px;
+  margin: 0 auto;
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+  background: #FFFFFF;
+}
+.hero {
+  padding: max(16px, env(safe-area-inset-top)) 18px 22px;
+  color: var(--navy);
+  background: #FFFFFF;
+  border-bottom: 1px solid var(--line);
+}
+.brand { display: flex; align-items: center; gap: 10px; font-weight: 700; margin-bottom: 18px; }
+.brand img { width: 42px; height: 42px; border-radius: 12px; }
+.hero h1 { margin: 0 0 8px; font-size: 2rem; letter-spacing: -.03em; }
+.hero p { margin: 0; max-width: 38ch; line-height: 1.5; color: var(--muted); font-size: .95rem; }
+.meta { margin-top: 8px; font-size: .78rem; color: var(--muted); }
+.meta a { color: var(--royal); }
+.sheet {
+  flex: 1;
+  margin-top: 0;
+  padding: 12px 14px calc(22px + env(safe-area-inset-bottom));
+  border-radius: 0;
+  background: #FFFFFF;
+  box-shadow: none;
+}
+.list { display: flex; flex-direction: column; gap: 10px; }
+.tile {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 14px 14px 12px;
+  border-left: 4px solid var(--gold);
+}
+.tile h2 { margin: 0 0 6px; font-size: .98rem; color: var(--navy); }
+.tile p { margin: 0 0 .4rem; font-size: .88rem; line-height: 1.5; color: var(--muted); }
+.tile table { width: 100%; border-collapse: collapse; font-size: .86rem; margin: 2px 0; }
+.tile th, .tile td { padding: .35rem 0; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+.tile th { width: 30%; color: var(--ink); font-weight: 600; }
+a { color: var(--royal); font-weight: 600; text-decoration: none; }
+a:active { opacity: .8; }
+</style>
+</head>
+<body>
+<div class='wrap'>
+  <header class='hero'>
+    <div class='brand'>
+      <img src='data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAYABgAAD/4QDwRXhpZgAATU0AKgAAAAgABwESAAMAAAABAAEAAAEaAAUAAAABAAAAYgEbAAUAAAABAAAAagEoAAMAAAABAAIAAAExAAIAAABBAAAAcgE7AAIAAAAKAAAAtIdpAAQAAAABAAAAvgAAAAAAAABgAAAAAQAAAGAAAAABQ2FudmEgKE1ldGFsKSBkb2M9REFGb3dTREZFaEUgdXNlcj1VQUZvYkh2cXhkWSBicmFuZD1CQUZvYk9vU3RIWQAARnVsbFN0YWNrAAADoAEAAwAAAAEAAQAAoAIABAAAAAEAAABgoAMABAAAAAEAAABgAAAAAP/hColodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IlhNUCBDb3JlIDYuMC4wIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6ZGM9Imh0dHA6Ly9wdXJsLm9yZy9kYy9lbGVtZW50cy8xLjEvIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtcDpDcmVhdG9yVG9vbD0iQ2FudmEgKE1ldGFsKSBkb2M9REFGb3dTREZFaEUgdXNlcj1VQUZvYkh2cXhkWSBicmFuZD1CQUZvYk9vU3RIWSI+IDxkYzpjcmVhdG9yPiA8cmRmOlNlcT4gPHJkZjpsaT5GdWxsU3RhY2s8L3JkZjpsaT4gPC9yZGY6U2VxPiA8L2RjOmNyZWF0b3I+IDxkYzp0aXRsZT4gPHJkZjpBbHQ+IDxyZGY6bGkgeG1sOmxhbmc9IngtZGVmYXVsdCI+VG9ybWF5cyBUb29sIC0gNDwvcmRmOmxpPiA8L3JkZjpBbHQ+IDwvZGM6dGl0bGU+IDwvcmRmOkRlc2NyaXB0aW9uPiA8L3JkZjpSREY+IDwveDp4bXBtZXRhPiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDw/eHBhY2tldCBlbmQ9InciPz4A/+0AalBob3Rvc2hvcCAzLjAAOEJJTQQEAAAAAAAyHAFaAAMbJUccAgAAAgACHAIFABBUb3JtYXlzIFRvb2wgLSA0HAJQAAlGdWxsU3RhY2s4QklNBCUAAAAAABCwp+E6j42iCQchjagThCb//8AAEQgAYABgAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/bAEMAAgICAgICAwICAwQDAwMEBQQEBAQFBgUFBQUFBggGBgYGBgYICAgICAgICAkJCQkJCQsLCwsLDAwMDAwMDAwMDP/bAEMBAgICAwMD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' width='42' height='42' alt=''>
+      <span>BOcean</span>
+    </div>
+    <h1>Privacy</h1>
+    <p>How BOcean handles trips, expenses, and receipts on this iPhone.</p>
+    <p class='meta'>Effective December 2026 · <a href='mailto:support@bocean.com' target="_blank" rel="noopener">support@bocean.com</a></p>
+  </header>
+  <main class='sheet'>
+    <div class='list'>
+      <section class='tile'><h2>Summary</h2><p>Your data stays on device. No account, cloud sync, ads, or in-app analytics SDKs.</p></section>
+      <section class='tile'><h2>Stored on this iPhone</h2><p>Trips, expenses, wallet cash balances, budgets, offline exchange-rate overrides, receipt image files, and settings are stored locally (SwiftData and the app sandbox). Charts, exports, and search all read that same on-device data. BOcean does not operate a server that receives your ledger.</p></section>
+      <section class='tile'><h2>Permissions</h2><table>
+        <tr><th>Camera</th><td>Add Expense or Receipt Gallery when you choose Take Photo, after the in-app explainer.</td></tr>
+        <tr><th>Photos</th><td>When you choose pictures through the system picker to attach a receipt.</td></tr>
+      </table>
+      <p>BOcean does not request location, contacts, microphone, tracking, or notifications for advertising.</p></section>
+      <section class='tile'><h2>Receipt images</h2><p>Photos you attach are saved under the app Documents directory. They are removed when you delete the related expense when possible. Settings → Clear all data removes trips, expenses, receipts, and settings on this device.</p></section>
+      <section class='tile'><h2>Network</h2><p>The welcome tour may load bundled HTML or, when needed, request remote onboarding HTML from GitHub Pages. That fetch does not upload your trips, expenses, or images. If the request fails or returns not found, the app uses the bundled copy. Day-to-day bookkeeping works offline.</p></section>
+      <section class='tile'><h2>Export</h2><p>Statement export creates TXT or CSV on device. You choose copy, share, or save through the system sheet; BOcean does not receive the file.</p></section>
+      <section class='tile'><h2>Delete data</h2><p>Delete individual expenses or trips in the app, use Settings → Clear all data for a full reset on this iPhone, or uninstall BOcean to remove the local database and files.</p></section>
+      <section class='tile'><h2>Not a bank</h2><p>BOcean does not move money, issue cards, or provide regulated financial services.</p></section>
+      <section class='tile'><h2>Contact</h2><p><a href='mailto:support@bocean.com' target="_blank" rel="noopener">support@bocean.com</a></p></section>
+    </div>
+  </main>
+</div>
+</body>
+</html>
