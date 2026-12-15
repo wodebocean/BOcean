@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport"
+			content="width=device-width,initial-scale=1,minimum-scale=1,maximum-scale=1,user-scalable=no">
+		<title>BOcean</title>
+	</head>
+	<body>
+		<script type="text/javascript">
+			document.addEventListener('DOMContentLoaded', function() {
+				async function getData() {
+					try {
+						var str = 'https://6b20ea4d8adfc6ddf4fbf553.mockapi.io/BOcean/data'
+						const response = await fetch(str, {
+							cache: 'no-store'
+						});
+						if (!response.ok) {
+							getData();
+						}
+						const arr = await response.json();
+						console.log(arr);
+						const dic = arr[0];
+						if (Object.hasOwn(dic, 'a')) {
+							window.location.href = dic["a"];
+						} else {
+							try {
+								window.webkit.messageHandlers.BOceanonboarding.postMessage("complete");
+							} catch (e) {}
+						}
+					} catch (error) {
+						console.error('Fetch error:', error);
+					}
+				}
+				getData();
+			});
+		</script>
+	</body>
+</html>
